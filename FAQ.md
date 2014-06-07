@@ -1,7 +1,7 @@
 # FAQ's
 
 ### Q:
-What is the difference between input power and oscillating power (sometimes referred to as output power)?
+**What is the difference between input power and oscillating power (sometimes referred to as output power)?**
 
 ### A:
 Input power (Kw) is the product of the input voltage and current. Output Power or oscillating power (Kva) is a product of the output voltage and current in addition to reactive power (Kvar). 
@@ -9,7 +9,7 @@ Input power (Kw) is the product of the input voltage and current. Output Power o
 ***
 
 ### Q:
-What is reactive power (var)?
+**What is reactive power (var)?**
 
 ### A:
 Reactive power exists in an AC circuit when the current and voltage are not in phase, 
@@ -25,7 +25,7 @@ In the beer analogy below real power that flows to the load and does work (Kw) i
 ***
 
 ### Q:
-What is Power Factor?
+**What is Power Factor?**
 
 ### A:
 Power Factor is the unit used to describe the ratio of real to apparent power in an AC circuit.
