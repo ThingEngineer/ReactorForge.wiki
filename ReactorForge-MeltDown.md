@@ -1,6 +1,6 @@
 ## ReactorForge - MeltDown
 
-MeltDown is the "big boy". Built to run on 240V three phase for the sole purpose of large crucible melting work.
+MeltDown is the "big boy". Built to run on 240V three phase for the sole purpose of large crucible melts.
 
 This model is a also modification to the CriticalMass model, including but not limited to:
 
