@@ -24,6 +24,7 @@ Eventually the ReactorForge project may result in multiple hardware designs, but
 * Fully enclosed/sealed case to prevent build up of shop metal dust and other nasty contaminates that will reduce the life of the machine. This requires internal cooling of the air as the water blocks and bus cooling will not be sufficient to cool the air for the components not on a water cooled surface (ie. power supply, igbt drivers and the main control board).
 * Under and over voltage detection.
 * IGBT drivers with over current/voltage protection to prevent IGBT module failure.
+* Mains power factor of .96 to 1 (currently .99)
 * Mains power line filter.
 
 **Features considered but not yet implemented.**
