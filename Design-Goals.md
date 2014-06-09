@@ -30,3 +30,9 @@ Eventually the ReactorForge project may result in multiple hardware designs, but
 **Features considered but not yet implemented.**
 * Input to allow temperature control of the work piece.
 * Low voltage output to indicate unit operation.
+
+
+**Wish List**
+* Develop low cost radiant cooler
+* Develop low cost active chiller
+* Develop low cost optical pyrometer
