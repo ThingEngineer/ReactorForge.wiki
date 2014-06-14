@@ -9,3 +9,5 @@ Going from this:
 
 To this made all the difference in helping understand the underlying processes at work.
 ![After ReactorGraph](https://raw.github.com/joshcam/ReactorForge/master/doc/images/processing_after.png)
+
+This is also extremely helpful for PID tuning, as you can send data back to the live running process and see the results immediately.
