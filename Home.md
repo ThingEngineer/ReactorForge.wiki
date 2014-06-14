@@ -7,6 +7,10 @@ Welcome to the ReactorForge wiki! For project status and information about React
 * [ReactorForge MeltDown](https://github.com/joshcam/ReactorForge/wiki/ReactorForge-MeltDown)
 * [FAQ](https://github.com/joshcam/ReactorForge/wiki/FAQ)
 
+## Advanced Tools
+
+* [ReactorGraph](https://github.com/joshcam/ReactorForge/wiki/ReactorGraph)
+
 ## Developer Notes
 
 * [Design Goals](https://github.com/joshcam/ReactorForge/wiki/Design-Goals)
