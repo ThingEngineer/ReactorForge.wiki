@@ -5,7 +5,7 @@ ReactorGraph is a processing sketch that graphs and logs data sent over a serial
 ReactorGraph was written in the early stages of design to help me visualize operational parameters while the induction heater was running. 
 
 Going from this:
-![Before ReactorGraph](https://raw.github.com/joshcam/ReactorForge/master/doc/images/processing_before.jpg)
+![Before ReactorGraph](https://raw.github.com/joshcam/ReactorForge/master/doc/images/processing_before.png)
 
 To this made all the difference in helping understand the underlying processes at work.
 ![After ReactorGraph](https://raw.github.com/joshcam/ReactorForge/master/doc/images/processing_after.png)
