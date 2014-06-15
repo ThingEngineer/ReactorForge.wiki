@@ -4,11 +4,10 @@ Welcome to the ReactorForge wiki! For project status and information about hardw
 
 ## Documentation
 
-* [CriticalMass](https://github.com/joshcam/ReactorForge/wiki/ReactorForge-CriticalMass)
-* [HalfLife](https://github.com/joshcam/ReactorForge/wiki/ReactorForge-HalfLife)
-* [MeltDown](https://github.com/joshcam/ReactorForge/wiki/ReactorForge-MeltDown)
+* [CriticalMass (_Active_)](https://github.com/joshcam/ReactorForge/wiki/ReactorForge-CriticalMass)
+* [HalfLife (_Future_)](https://github.com/joshcam/ReactorForge/wiki/ReactorForge-HalfLife)
+* [MeltDown (_Future_)](https://github.com/joshcam/ReactorForge/wiki/ReactorForge-MeltDown)
 * [Core](https://github.com/joshcam/ReactorForge/wiki/ReactorForge-Core)
-* [FAQ](https://github.com/joshcam/ReactorForge/wiki/FAQ)
 
 ## Advanced Tools
 
@@ -17,3 +16,4 @@ Welcome to the ReactorForge wiki! For project status and information about hardw
 ## Developer Notes
 
 * [Design Goals](https://github.com/joshcam/ReactorForge/wiki/Design-Goals)
+* [Technical FAQs](https://github.com/joshcam/ReactorForge/wiki/FAQ)
