@@ -35,4 +35,4 @@ Eventually the ReactorForge project may result in multiple hardware designs, but
 **Wish List**
 * Develop low cost radiant cooler
 * Develop low cost active chiller
-* Develop low cost optical pyrometer
+* Develop low cost automated optical pyrometer
