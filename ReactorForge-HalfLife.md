@@ -10,7 +10,7 @@ This model is a simple modification to the CriticalMass model, including but not
 * Matching transformer
 * Enclosure
 
-**Core Component selection**
+**Core component selection**
 
-**Firmware Modification**
+**Firmware modifications**
 
