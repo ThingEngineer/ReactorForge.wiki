@@ -11,5 +11,6 @@ This model is a simple modification to the CriticalMass model, including but not
 * Enclosure
 
 **Core Component selection**
+
 **Firmware Modification**
 
