@@ -7,6 +7,7 @@ Welcome to the ReactorForge wiki! For project status and information about hardw
 * [ReactorForge CriticalMass](https://github.com/joshcam/ReactorForge/wiki/ReactorForge-CriticalMass)
 * [ReactorForge HalfLife](https://github.com/joshcam/ReactorForge/wiki/ReactorForge-HalfLife)
 * [ReactorForge MeltDown](https://github.com/joshcam/ReactorForge/wiki/ReactorForge-MeltDown)
+* [ReactorForge Core](https://github.com/joshcam/ReactorForge/wiki/ReactorForge-Core)
 * [FAQ](https://github.com/joshcam/ReactorForge/wiki/FAQ)
 
 ## Advanced Tools
