@@ -7,6 +7,9 @@ For performance characteristics see the datasheets below:
 * Powerex VLA106-15242 DC to DC Converter [Datasheet](http://www.pwrx.com/pwrx/docs/vla106_15242.pdf)
 
 
+***
+
+
 ![Hybrid Driver Connections](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/hybrid_driver_connections.png)
 
 **Bare Prototype Boards**
