@@ -8,6 +8,7 @@ Welcome to the ReactorForge wiki! For project status and information about hardw
 * [HalfLife (_Future_)](https://github.com/joshcam/ReactorForge/wiki/ReactorForge-HalfLife)
 * [MeltDown (_Future_)](https://github.com/joshcam/ReactorForge/wiki/ReactorForge-MeltDown)
 * [Core](https://github.com/joshcam/ReactorForge/wiki/ReactorForge-Core)
+* [Hybrid Driver](https://github.com/joshcam/ReactorForge/wiki/ReactorForge-Hybrid-Driver)
 
 ## Advanced Tools
 
