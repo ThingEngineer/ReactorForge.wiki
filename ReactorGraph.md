@@ -1,6 +1,6 @@
 ## ReactorGraph
 
-[ReactorGraph](https://github.com/joshcam/ReactorForge/tree/master/software/processing/ReactorGraph) is a Processing sketch that graphs and logs data sent over a serial connection. [Processing](http://processing.org/) is free to download, easy to learn and open source.
+[ReactorGraph](https://github.com/joshcam/ReactorForge/tree/master/software/processing/ReactorGraph) is a Processing sketch that graphs and logs data sent over a serial connection. Processing is free to [download](http://processing.org/), easy to learn and open source.
 
 ReactorGraph was written in the early stages of design to help me visualize operational parameters while the induction heater was running. 
 
