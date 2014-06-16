@@ -9,10 +9,14 @@ Powerex VLA106-15242 DC to DC Converter [Datasheet](http://www.pwrx.com/pwrx/doc
 
 ![Hybrid Driver Connections](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/hybrid_driver_connections.png)
 
+**Bare Prototype Boards**
 ![Bare Prototype Boards](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/bare_boards.jpeg)
 
+**Hybrid Driver Mounted on and IGBT**
 ![Hybrid Driver Mounted on and IGBT](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/mounted_on_igbt.jpg)
 
+**Hybrid Driver Mounted on an Inverter Assembly**
 ![Hybrid Driver Mounted on an Inverter Assembly](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/on_inverter_assembly.jpg)
 
+**Test Setup**
 ![Test Setup](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/test_setup.jpg)
