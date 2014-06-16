@@ -5,7 +5,9 @@
 For performance characteristics see the datasheets below:
 
 Powerex M57962L Hybrid IC [Datasheet](http://www.pwrx.com/pwrx/docs/m57962.pdf)
+
 Powerex VLA106-15242 DC to DC Converter [Datasheet](http://www.pwrx.com/pwrx/docs/vla106_15242.pdf)
+
 
 ![Hybrid Driver Connections](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/hybrid_driver_connections.png)
 
