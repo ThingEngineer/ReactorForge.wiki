@@ -7,4 +7,12 @@ Powerex M57962L Hybrid IC [Datasheet](http://www.pwrx.com/pwrx/docs/m57962.pdf)
 
 Powerex VLA106-15242 DC to DC Converter [Datasheet](http://www.pwrx.com/pwrx/docs/vla106_15242.pdf)
 
-![Hybrid Driver Connections](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver_connections.png)
+![Hybrid Driver Connections](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/hybrid_driver_connections.png)
+
+![Bare Prototype Boards](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/bare_boards.jpeg)
+
+![Hybrid Driver Mounted on and IGBT](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/mounted_on_igbt.jpg)
+
+![Hybrid Driver Mounted on an Inverter Assembly](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/on_inverter_assembly.jpg)
+
+![Test Setup](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/test_setup.jpg)
