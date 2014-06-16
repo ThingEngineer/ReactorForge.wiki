@@ -34,6 +34,10 @@ Core is the main control board for ReactorForge and is powered by an Atmel [AT90
 * Atmel AVR 8-bit power stage controller (AT90PWM316)
 * ICSP programing header, doubles as Serial/Bluetooth comm port
 
+
+***
+
+
 ![Core Front](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/rf_core_front.png)
 
 ![Core Back](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/rf_core_back.png)
