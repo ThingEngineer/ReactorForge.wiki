@@ -38,6 +38,6 @@ Core is the main control board for ReactorForge and is powered by an Atmel [AT90
 ***
 
 
-![Core Front](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/rf_core_front.png)
+![Core Front](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/core/rf_core_front.png)
 
-![Core Back](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/rf_core_back.png)
+![Core Back](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/core/rf_core_back.png)
