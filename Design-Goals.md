@@ -1,4 +1,4 @@
-Eventually the ReactorForge project may result in multiple hardware designs, but the initial goal is to build a single induction heater usable by the most people in the capacity range most common. Also be extremely rugged, reliable, user friendly and open source.
+The primary goal of the ReactorForge project is to provide an open source induction heater usable by the most people in the capacity range most common, be extremely rugged, reliable and user friendly.
 
 **This is a list of the initial design goals for the base unit (ReactorForge - CriticalMass). All features listed here are operational in the beta unit**
 
