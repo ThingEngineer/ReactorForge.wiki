@@ -14,7 +14,7 @@ Core is the main control board for ReactorForge and is powered by an Atmel [AT90
 * PWM piezo driver & element (active high, ~60dB at 3KHz)
 
 **Sensors**
-* DS18B20 temperature sensors (Qty 4) on a single one-wire bus (with power & ground, not parasitic)
+* DS18B20 temperature sensors (Qty 4) on a single one-wire bus (with power & ground, not parasitic due to long runs and close proximity to high power RF noise)
 * Mains current transformer - current sensing (voltage output, ADC read)
 * Inverter current transformer - current sensing (voltage output, ADC read) and phase detection (pulse output via comparator, PSCin)
 * Mains zero cross detection (pulse output, drives external interrupt)
