@@ -25,7 +25,7 @@ Core is the main control board for ReactorForge and is powered by an Atmel [AT90
 * Dual hybrid IGBT drivers with current/voltage protection x 2
 
 **Power**
-* Mains power line filter (5 stage, across the line x2 & line bypass caps, common & differential mode chokes)
+* Mains power line filter (5 stage: across the line x2, line bypass caps, common & differential mode chokes)
 * Contactor triac switch (opto-isolated, 4A capable, 1A fused)
 * --- 40A mains contactor, 240V coil
 * Pump triac switch (opto-isolated, 16 Amp capable, 10A fused)
