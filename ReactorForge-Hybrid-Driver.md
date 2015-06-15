@@ -21,5 +21,5 @@ For performance characteristics see the datasheets below:
 **Hybrid Driver Mounted on an Inverter Assembly**
 ![Hybrid Driver Mounted on an Inverter Assembly](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/on_inverter_assembly.jpg)
 
-**Test Platform**
+**Inverter Test Platform**
 ![Test Setup](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/test_setup.jpg)
