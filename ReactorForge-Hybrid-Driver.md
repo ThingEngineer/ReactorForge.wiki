@@ -18,8 +18,8 @@ For performance characteristics see the datasheets below:
 **Hybrid Driver Mounted on an IGBT**
 ![Hybrid Driver Mounted on and IGBT](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/mounted_on_igbt.jpg)
 
-**Hybrid Driver Mounted on an Inverter Assembly**
-![Hybrid Driver Mounted on an Inverter Assembly - Filter cap for testing purposes only.](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/on_inverter_assembly.jpg)
+**Hybrid Driver Mounted on an Inverter Assembly** - Filter cap for testing purposes only.
+![Hybrid Driver Mounted on an Inverter Assembly](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/on_inverter_assembly.jpg)
 
 **Inverter Test Platform**
 ![Test Setup](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/test_setup.jpg)
