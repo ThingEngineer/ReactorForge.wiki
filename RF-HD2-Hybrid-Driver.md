@@ -1,4 +1,4 @@
-## Hybrid Driver
+## RF-HD2 Hybrid Driver
 
 [Hybrid Driver](https://github.com/joshcam/ReactorForge/tree/master/hardware/Hybrid%20Driver) is a dual IGBT module gate driver based on the Powerex VLA504-01/VLA503-01 hybrid IC for driving n-channel IGBTs. This driver is an ideal choice for high power inverter applications such as that in the ReactorForge induction heater. It can drive high current IGBT modules and features short circuit protection via built-in desaturation detectors, keeping the system safe during harsh operation.
 
