@@ -8,6 +8,8 @@ For performance characteristics see the datasheets below:
 
 _Note:_ The photos shown here are of board version 1.0 to 1.2, the current version is [1.3](https://github.com/joshcam/ReactorForge/tree/master/hardware/Hybrid%20Driver). The necessary connections are however the same.
 
+Follow these [ReactorForge shop](https://reactorforge.com/store/) links to view detailed [plans](https://reactorforge.com/hybrid-gate-driver-plans/) to build your own, purchase a [kit](https://reactorforge.com/product/hybrid-driver-kit/) with all the parts you need, or a [pre-built](https://reactorforge.com/product/hybrid-driver/) driver ready to use.
+
 ***
 
 
